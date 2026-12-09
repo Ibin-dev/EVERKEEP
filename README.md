@@ -139,10 +139,6 @@ The application has been tested locally, including data persistence and JSON bac
 - Automated warranty reminders.
 - Enhanced reporting and analytics.
 
-## Acknowledgement
-
-Developed as part of the student project initiative at **Oltrix Education**.
-
 ---
 
 **EVERKEEP – Your possessions have a history. Give that history a home.**
